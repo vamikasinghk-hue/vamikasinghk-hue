@@ -1,5 +1,5 @@
 ### Hi there, I'm Vamika Singh 👋
-## Introduction
+
 I am a second-year **Bachelor of Commerce (Honours)** student at **Hansraj College, University of Delhi**. I am passionate about data analysis, financial insights, and business intelligence. 
 
 ---
