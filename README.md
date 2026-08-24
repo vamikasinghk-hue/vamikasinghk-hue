@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Vamika Singh 👋
 
-<!--
-**vamikasinghk-hue/vamikasinghk-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a second-year **Bachelor of Commerce (Honours)** student at **Hansraj College, University of Delhi**. I am passionate about data analysis, financial insights, and business intelligence. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills & Tools
+* **Data Visualization & Analysis:** Power BI (DAX, Power Query), Excel
+* **Programming & Tools:** Canva, Microsoft Word
+* **Certifications & Learning:** McKinsey Forward Program, Deloitte Data Analytics Job Simulation, Walmart Association Job Simulation
+
+---
+
+### 📊 Featured Projects
+*(Check out my repositories below for full project documentation and screenshots of my Power BI dashboards!)*
+
+---
+
+### 📫 Connect with Me
+* **GitHub:** [vamikasinghk-hue](https://github.com/vamikasinghk-hue)
